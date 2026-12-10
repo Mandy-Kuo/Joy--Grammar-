@@ -1,0 +1,16 @@
+/* Joy English brand bar on lesson pages. Height is --joy-bar so full-screen lessons can make room. */
+:root{--joy-bar:38px}
+#joy-bar{position:relative;z-index:50;height:var(--joy-bar);box-sizing:border-box;display:flex;align-items:center;gap:14px;
+ padding:3px max(2vw,14px) 0;background:#fff;border-bottom:1px solid #e7e9ee;font:700 15px Nunito,Arial,"Noto Sans TC",sans-serif;color:#1d2b4f}
+#joy-bar::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;
+ background:linear-gradient(90deg,#e60012,#e8641c 45%,#ffd83d 70%,#5e9a1d 85%,#2a6fb5)}
+#joy-bar .joy-logo{display:flex;align-items:center;height:100%}
+#joy-bar img{height:22px;width:auto;display:block}
+#joy-bar .joy-where{border-left:1px solid #d5d9e0;padding-left:14px;white-space:nowrap}
+#joy-bar .joy-where b{color:#e60012;font-weight:900}
+#joy-bar .joy-where i{font-style:normal;margin:0 6px;color:#9aa3b2}
+#joy-bar .joy-back{margin-left:auto;color:#1d2b4f;text-decoration:none;border:1px solid #d5d9e0;border-radius:9px;padding:3px 10px;white-space:nowrap;font-size:13px}
+#joy-bar .joy-back:hover{border-color:#e60012;color:#e60012}
+#joy-bar a:focus-visible{outline:3px solid #ffd83d;outline-offset:2px}
+@media print{#joy-bar{display:none}}
+@media(max-width:520px){#joy-bar{gap:8px;font-size:14px;padding-left:10px;padding-right:10px}#joy-bar img{height:20px}#joy-bar .joy-where{padding-left:8px}#joy-bar .joy-back{font-size:13px;padding:4px 8px}#joy-bar .joy-lv{display:none}}
