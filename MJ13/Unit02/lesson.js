@@ -91,10 +91,10 @@ const slides = [
 
  // Speaking, after Quiz A (new questions).
  {type:"practice", phase:"Speaking", title:"Ask and answer", items:[
-  {cue:"What’s your mom’s hobby?", words:["enjoy","cook"], a:"s:She|v:enjoys|k:cooking.", gap:[1,2]},
-  {cue:"Do you like playing basketball?", words:["Yes","love","play"], a:"g:Yes,|s:I|v:love|k:playing|g:basketball.", gap:[2,3],
+  {cue:"What’s your mom’s hobby? (enjoy / cook)", a:"s:She|v:enjoys|k:cooking.", gap:[1,2]},
+  {cue:"Do you like playing basketball?", a:"g:Yes,|s:I|v:love|k:playing|g:basketball.", gap:[2,3],
    note:"Also OK: Yes, I love to play basketball."},
-  {cue:"What do you love to do?", words:["love","read comic books"], a:"s:I|v:love|k:to read|g:comic books.", gap:[1,2,3],
+  {cue:"What do you love to do?", a:"s:I|v:love|k:to read|g:comic books.", gap:[1,2,3],
    note:"Also OK: I love reading comic books. After this, students can answer with their own hobbies."}
  ]},
 
