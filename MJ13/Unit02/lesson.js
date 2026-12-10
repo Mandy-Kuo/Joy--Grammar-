@@ -106,7 +106,7 @@ const slides = [
 
  // Closure: new questions on the Quiz D pictures, answered a different way.
  {type:"write", phase:"Closure · Write the sentence", title:"v:Does|s:the man|v:like|k:to go out|g:on rainy days?", art:"rainy", plain:true,
-  who:"A rainy day", cue:"Asked with to + verb → answer with to + verb.", a:"g:No,|s:he|v:hates|k:to go out|g:on rainy days."},
+  who:"A rainy day", cue:"Asked with to + verb → answer with to + verb.", a:"g:No,|s:he|v:hates|k:to go out|g:on rainy days.", note:"Another answer: No, he doesn’t like to go out on rainy days."},
  {type:"write", phase:"Closure · Write the sentence", title:"g:What|v:does|s:Tom|v:love|k:to do?", art:"ski", plain:true,
   who:"Tom", cue:"Asked with to + verb → answer with to + verb.", a:"s:He|v:loves|k:to ski."},
  {type:"write", phase:"Closure · Write the sentence", title:"g:What|v:do|s:they|v:enjoy|k:doing?", art:"garden", plain:true,
