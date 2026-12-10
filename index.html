@@ -4,32 +4,110 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Joy English Grammar Teaching Hub</title>
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#17324d;--muted:#6b7f92;--blue:#2f6fe4;--line:#dce7f2;--card:#fff;--bg1:#eef7ff;--bg2:#f8fbff;--green:#1f9d68;--shadow:0 14px 34px rgba(35,74,115,.12)}*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--bg1),var(--bg2));min-height:100vh}.wrap{max-width:1100px;margin:auto;padding:34px 22px 60px}.hero{background:#fff;border:1px solid var(--line);border-radius:28px;padding:34px 36px;box-shadow:var(--shadow);margin-bottom:26px}.eyebrow{font-size:14px;font-weight:800;letter-spacing:.1em;color:var(--blue);text-transform:uppercase;margin-bottom:10px}h1{font-size:44px;line-height:1.08;margin:0 0 10px}.lead{font-size:21px;color:var(--muted);margin:0;line-height:1.5}.section-title{font-size:26px;margin:30px 0 14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px 20px;min-height:146px;box-shadow:0 8px 20px rgba(35,74,115,.07);position:relative}.card.live{display:block;text-decoration:none;color:inherit;border-color:#9bbcff;transition:.18s}.card.live:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(35,74,115,.14)}.level{font-size:34px;font-weight:900;color:var(--blue)}.status{margin-top:10px;font-size:15px;font-weight:700}.status.live-text{color:var(--green)}.status.soon{color:#8a9aaa}.pill{position:absolute;right:14px;top:14px;background:#eaf2ff;color:var(--blue);font-size:12px;font-weight:800;padding:6px 9px;border-radius:999px}.note{margin-top:24px;background:#fff8de;border:2px solid #ffe39a;border-radius:18px;padding:17px 19px;font-size:17px;line-height:1.5}.footer{margin-top:26px;text-align:center;color:var(--muted);font-size:14px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}h1{font-size:36px}.hero{padding:28px 24px}}@media(max-width:520px){.grid{grid-template-columns:1fr}.wrap{padding:18px 12px 36px}.hero{border-radius:20px;padding:24px 20px}h1{font-size:32px}.lead{font-size:18px}.card{min-height:118px}}
+:root{
+ --red:#e60012;--red-dark:#b8000e;--navy:#1d2b4f;--ink:#1f2937;--muted:#4b5563;
+ --line:#e7e9ee;--bg:#f7f8fa;
+ --blue:#2a6fb5;--green:#5e9a1d;--purple:#764a96;--orange:#e8641c;--yellow:#ffd83d;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,"Noto Sans TC",Arial,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden}
+a{color:inherit}
+
+/* Top bar */
+.top{background:#fff;border-bottom:1px solid var(--line);position:relative}
+.top::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--red),var(--orange) 45%,var(--yellow) 70%,var(--green) 85%,var(--blue))}
+.top .in{max-width:1120px;margin:auto;padding:20px 22px 16px;display:flex;align-items:center;gap:20px}
+.top img{height:50px;width:auto;display:block}
+.brand-sub{border-left:1px solid #d5d9e0;padding-left:18px;line-height:1.25}
+.brand-sub b{display:block;font-size:19px;font-weight:900;color:var(--navy)}
+.brand-sub span{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.08em}
+.campus{margin-left:auto;background:var(--navy);color:#fff;font:700 14px "Noto Sans TC",sans-serif;padding:8px 14px;border-radius:10px;white-space:nowrap}
+
+/* Hero */
+.wrap{max-width:1120px;margin:auto;padding:0 22px 60px}
+.hero{position:relative;padding:46px 0 34px}
+.hero::after{content:"";position:absolute;right:0;top:30px;width:340px;height:190px;border-radius:50%;
+ background:radial-gradient(circle at 35% 50%,rgba(230,0,18,.16),transparent 60%),radial-gradient(circle at 70% 55%,rgba(255,216,61,.30),transparent 60%);filter:blur(18px);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--red);background:#fff0f1;border:1px solid #ffd2d6;padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(36px,5.2vw,58px);font-weight:900;line-height:1.05;margin:16px 0 0;color:var(--navy);letter-spacing:-.01em}
+.bar{width:84px;height:7px;border-radius:9px;background:linear-gradient(90deg,var(--red),var(--orange));margin:18px 0 16px}
+.lead{font-size:clamp(17px,1.8vw,21px);color:var(--muted);margin:0;line-height:1.55;font-weight:600;max-width:640px}
+
+/* Levels */
+.section-title{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:900;color:var(--navy);margin:16px 0 18px}
+.section-title::before{content:"";width:6px;height:28px;border-radius:4px;background:var(--red)}
+.section-title small{font-size:15px;font-weight:700;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 22px 22px;min-height:168px;display:flex;flex-direction:column;overflow:hidden}
+.card.live{text-decoration:none;box-shadow:0 10px 26px rgba(29,43,79,.09);transition:transform .18s,box-shadow .18s}
+.card.live::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:var(--c)}
+.card.live:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(29,43,79,.15)}
+.card.live:focus-visible{outline:4px solid var(--yellow);outline-offset:3px}
+.level{font-size:40px;font-weight:900;line-height:1;color:var(--navy)}
+.level em{font-style:normal;color:var(--c)}
+.pill{position:absolute;right:16px;top:20px;font-size:12px;font-weight:900;letter-spacing:.06em;padding:5px 10px;border-radius:999px;background:#eaf6e0;color:#3f6f10}
+.go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--red);color:#fff;font-weight:800;font-size:16px;padding:10px 16px;border-radius:12px;min-height:44px}
+.card.live:hover .go{background:var(--red-dark)}
+.card.soon{background:#fbfbfc;border-style:dashed;border-color:#d7dbe2}
+.card.soon .level{color:#9aa3b2}
+.soon-text{margin-top:auto;font-size:15px;font-weight:800;color:#6b7280}
+
+/* Note + footer */
+.note{margin-top:30px;display:flex;gap:16px;align-items:flex-start;background:#fffbe6;border:2px solid #ffe58a;border-radius:18px;padding:18px 20px;font-size:17px;line-height:1.55}
+.note .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--yellow);display:grid;place-items:center;font-weight:900;font-size:22px;color:var(--navy)}
+.footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:center;align-items:center;gap:10px;color:var(--muted);font:700 14px "Noto Sans TC",Nunito,sans-serif}
+.footer i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block}
+
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){
+ .top .in{flex-wrap:wrap;gap:12px;padding:18px 16px 14px}.top img{height:40px}
+ .brand-sub{border-left:0;padding-left:0;width:100%;order:3}
+ .campus{font-size:13px;padding:6px 11px}
+ .wrap{padding:0 16px 40px}.hero{padding:30px 0 24px}.hero::after{display:none}
+ .grid{gap:12px}
+ .card{min-height:124px;padding:18px 14px 14px;border-radius:16px}.level{font-size:30px}
+ .pill{position:static;align-self:flex-start;margin-bottom:8px;font-size:11px;padding:4px 8px}
+ .go{font-size:14px;padding:8px 10px;white-space:nowrap;margin-top:12px}
+}
+@media(max-width:320px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<header class="top">
+ <div class="in">
+  <img src="assets/joy-logo.png" alt="佳音英語 Joy English">
+  <div class="brand-sub"><b>Grammar Teaching Hub</b><span>FOREIGN TEACHER GRAMMAR</span></div>
+  <div class="campus">樹林大同</div>
+ </div>
+</header>
+
 <div class="wrap">
-  <section class="hero">
-    <div class="eyebrow">Joy English · Foreign Teacher Grammar</div>
-    <h1>Grammar Teaching Hub</h1>
-    <p class="lead">Choose a Magic Joy level, then open the unit you need for class.</p>
-  </section>
+ <section class="hero">
+  <div class="eyebrow">Magic Joy · Grammar</div>
+  <h1>Grammar Teaching Hub</h1>
+  <div class="bar"></div>
+  <p class="lead">Choose a Magic Joy level, then open the unit you need for class.</p>
+ </section>
 
-  <h2 class="section-title">Magic Joy Levels</h2>
-  <div class="grid">
-    <div class="card"><div class="level">MJ9</div><div class="status soon">Coming soon</div></div>
-    <div class="card"><div class="level">MJ10</div><div class="status soon">Coming soon</div></div>
-    <a class="card live" href="MJ11/"><span class="pill">AVAILABLE</span><div class="level">MJ11</div><div class="status live-text">Open grammar lessons →</div></a>
-    <a class="card live" href="MJ12/"><span class="pill">AVAILABLE</span><div class="level">MJ12</div><div class="status live-text">Open grammar lessons →</div></a>
-    <a class="card live" href="MJ13/"><span class="pill">AVAILABLE</span><div class="level">MJ13</div><div class="status live-text">Open grammar lessons →</div></a>
-    <div class="card"><div class="level">MJ14</div><div class="status soon">Coming soon</div></div>
-    <div class="card"><div class="level">MJ15</div><div class="status soon">Coming soon</div></div>
-    <div class="card"><div class="level">MJ16</div><div class="status soon">Coming soon</div></div>
-  </div>
+ <h2 class="section-title">Magic Joy Levels <small>MJ9 – MJ16</small></h2>
+ <div class="grid">
+  <div class="card soon"><div class="level">MJ9</div><div class="soon-text">Coming soon</div></div>
+  <div class="card soon"><div class="level">MJ10</div><div class="soon-text">Coming soon</div></div>
+  <a class="card live" href="MJ11/" style="--c:var(--blue)"><span class="pill">AVAILABLE</span><div class="level">MJ<em>11</em></div><span class="go">Open lessons →</span></a>
+  <a class="card live" href="MJ12/" style="--c:var(--orange)"><span class="pill">AVAILABLE</span><div class="level">MJ<em>12</em></div><span class="go">Open lessons →</span></a>
+  <a class="card live" href="MJ13/" style="--c:var(--purple)"><span class="pill">AVAILABLE</span><div class="level">MJ<em>13</em></div><span class="go">Open lessons →</span></a>
+  <div class="card soon"><div class="level">MJ14</div><div class="soon-text">Coming soon</div></div>
+  <div class="card soon"><div class="level">MJ15</div><div class="soon-text">Coming soon</div></div>
+  <div class="card soon"><div class="level">MJ16</div><div class="soon-text">Coming soon</div></div>
+ </div>
 
-  <div class="note"><b>For teachers:</b> Bookmark this one page. As new grammar lessons are completed, they will be added under the correct MJ level automatically.</div>
-  <div class="footer">Joy English Grammar Teaching Website</div>
+ <div class="note"><span class="ic" aria-hidden="true">!</span><div><b>For teachers:</b> Bookmark this one page. As new grammar lessons are completed, they will be added under the correct MJ level automatically.</div></div>
+ <div class="footer"><i></i>佳音英語 Joy English · 樹林大同分校<i></i></div>
 </div>
 </body>
 </html>
