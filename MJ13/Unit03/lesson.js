@@ -85,11 +85,7 @@ const slides = [
    a:"s:They|v:will go|g:to the lake|k:to fish.", gap:[0,1,2,3,4,5,6,7]}
  ]},
 
- // Quiz practice: the Unit 3 Quiz grammar questions as printed (A1–A2, C3, D1–D3, E1–E3).
- {type:"model", phase:"Quiz practice", title:"Listen and say", lines:[
-  "s:The man|v:goes|g:to the lake|k:to watch|g:the sunrise.",
-  "s:My brother|g:often|v:travels|g:to different countries."
- ]},
+ // Quiz practice: the Unit 3 Quiz grammar questions as printed (D1–D3, E1–E3).
  {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
   {a:"s:Betty|v:went|g:to the top of the building|k:to see|g:the fireworks.",
    gap:[8,9], choices:["saw","seeing","to see","has seen"], correct:"to see", choiceRole:"k"},
@@ -97,10 +93,6 @@ const slides = [
    gap:[4,5], choices:["catch","catching","caught","to catch"], correct:"to catch", choiceRole:"k"},
   {cue:"Tim: I’m bored. Let’s go jogging at the park.", a:"g:Iris:|v:I’d rather not.|g:It’s too hot outside.",
    gap:[1,2,3], choices:["Of course.","I’d rather not.","I’m sure about that.","I don’t want to be alone."], correct:"I’d rather not.", choiceRole:"v"}
- ]},
- {type:"practice", phase:"Quiz practice", title:"would rather", items:[
-  {cue:"Amy: I’m going to attend a party at Jacky’s house. Do you want to come with me?",
-   a:"g:Bob:|v:I’d rather|k:stay|g:home. His parties are always boring.", gap:[2]}
  ]},
  {type:"practice", phase:"Quiz practice", title:"Put the words in order", items:[
   {words:["to find","They","to the USA","flew","the cure","."],

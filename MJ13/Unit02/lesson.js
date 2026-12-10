@@ -104,13 +104,7 @@ const slides = [
   {cue:"Jenny likes dancing.", a:"s:Jenny|v:likes|k:to dance.", gap:[2,3]}
  ]},
 
- // Quiz practice: the Unit 2 Quiz grammar questions as printed (A1–A2, C1–C2, D1–D3).
- {type:"practice", phase:"Quiz practice", title:"Choose the correct response", items:[
-  {cue:"What’s your dad’s hobby?", a:"g:He enjoys fishing.", gap:[0,1,2], noSentence:true,
-   choices:["He hates to fish.","He enjoys fishing.","He’ll go fishing tomorrow."], correct:"He enjoys fishing.", choiceRole:"g"},
-  {cue:"Do you like watching soap operas?", a:"g:Yes. I watch them when I have dinner.", gap:[0,1,2,3,4,5,6,7], noSentence:true,
-   choices:["Yes. I use soap to wash my hands.","Yes. I watch them when I have dinner.","Yes. I’ve been to Sydney Opera House once."], correct:"Yes. I watch them when I have dinner.", choiceRole:"g"}
- ]},
+ // Quiz practice: the Unit 2 Quiz grammar questions as printed (C1–C2, D1–D3).
  {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
   {a:"s:Gina|v:hates|k:traveling|g:alone. It’s boring to her.",
    gap:[2], choices:["traveled","traveling","travels","travel"], correct:"traveling", choiceRole:"k"},

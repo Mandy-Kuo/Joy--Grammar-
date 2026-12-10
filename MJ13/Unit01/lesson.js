@@ -108,11 +108,7 @@ const slides = [
  {type:"practice", phase:"Practice", title:"v:Has|s:Jane|v:taken out|g:the garbage|k:yet?", art:"jane-restored", plain:true, who:"Jane",
   a:"No,|s:she|v:hasn’t taken out|g:the garbage|k:yet.", gap:[1,2,3,4,5,6,7]},
 
- // Quiz practice: the Unit 1 Quiz grammar questions as printed (A1–A2, C1–C3, D1–D3).
- {type:"model", phase:"Quiz practice", title:"Listen and say", lines:[
-  "s:They|v:have lived|g:in the house|k:since|g:July.",
-  "s:The businessmen|v:have|k:already|v:got|g:in the taxi."
- ]},
+ // Quiz practice: the Unit 1 Quiz grammar questions as printed (C1–C3, D1–D3).
  {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
   {a:"s:The fishermen|v:have caught|g:many fish|k:since|g:4 a.m.",
    gap:[6], choices:["for","since","from","to"], correct:"since", choiceRole:"k"},
