@@ -38,7 +38,7 @@ const slides = [
  // ACT E1–E4.
  {type:"practice", phase:"Practice", title:"g:Why|v:did|s:the man and the woman|v:go|g:to Korea?", art:"korea", plain:true, who:"Korea",
   a:"s:They|v:went|g:to Korea|k:to ski.", gap:[4,5]},
- {type:"practice", phase:"Practice", title:"g:Why|v:will|s:Roy|v:stay|g:home tonight?", art:"roy", plain:true, who:"Roy",
+ {type:"practice", phase:"Practice", title:"g:Why|v:will|s:Roy|v:stay|g:home tonight?", art:"roy", plain:true, who:"Roy · his little son",
   a:"s:He|v:will stay|g:home|k:to look|g:after his son tonight.", gap:[2,3,5,6]},
  {type:"practice", phase:"Practice", title:"g:Why|v:does|s:the woman|v:jog|g:every day?", art:"jog", plain:true, who:"“I want to lose weight.”",
   a:"s:She|v:jogs|g:every day|k:to lose|g:weight.", gap:[4,5,6]},
@@ -248,7 +248,7 @@ function render() {
  $("card").classList.toggle("plain-visual", !!slide.plain);
  $("visual").innerHTML = slide.art
   ? (slide.sign ? '<span class="shop-sign">' + slide.sign + '</span>' : '')
-    + '<img alt="' + slide.who + '" src="art/' + slide.art + '.jpg?v=1"><b>' + slide.who + '</b>'
+    + '<img alt="' + slide.who + '" src="art/' + slide.art + '.jpg?v=2"><b>' + slide.who + '</b>'
     + (slide.time ? '<small>' + slide.time + '</small>' : '')
   : "";
  showQuestionPicker(slide.items);

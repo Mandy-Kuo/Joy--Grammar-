@@ -247,7 +247,7 @@ function render() {
  $("card").classList.toggle("plain-visual", !!slide.plain);
  $("visual").innerHTML = slide.art
   ? (slide.sign ? '<span class="shop-sign">' + slide.sign + '</span>' : '')
-    + '<img alt="' + slide.who + '" src="art/' + slide.art + '.jpg?v=1"><b>' + slide.who + '</b>'
+    + '<img alt="' + slide.who + '" src="art/' + slide.art + '.jpg?v=2"><b>' + slide.who + '</b>'
     + (slide.time ? '<small>' + slide.time + '</small>' : '')
   : "";
  showQuestionPicker(slide.items);

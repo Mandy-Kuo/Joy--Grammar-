@@ -56,13 +56,13 @@ const slides = [
 
  // Textbook "Look and write" 1 and 2.
  {type:"practice", phase:"Practice", title:"Look and write · Alice", art:"alice", who:"Alice", items:[
-  {a:"s:Alice|v:loves|k:to ski|g:in winter, and|s:she|v:enjoys|k:gardening|g:in spring.", gap:[3,9]},
-  {a:"s:She|v:doesn’t like|k:to watch|g:soap operas.|It’s a waste of time.", gap:[4,5,6]}
+  {cue:"Alice / ❤️ ski (winter) · 😊 garden (spring)", a:"s:Alice|v:loves|k:to ski|g:in winter, and|s:she|v:enjoys|k:gardening|g:in spring.", gap:[3,9]},
+  {cue:"Alice / 💔 watch soap operas", a:"s:She|v:doesn’t like|k:to watch|g:soap operas.|It’s a waste of time.", gap:[4,5,6]}
  ]},
  {type:"practice", phase:"Practice", title:"Look and write · Bobby", art:"bobby", who:"Bobby", items:[
-  {a:"s:Bobby|v:enjoys|k:collecting|g:stamps and|k:playing|g:badminton.", gap:[1],
+  {cue:"Bobby / 😊 collect stamps · 😊 play badminton", a:"s:Bobby|v:enjoys|k:collecting|g:stamps and|k:playing|g:badminton.", gap:[1],
    note:"Also OK: likes / loves."},
-  {a:"g:But|s:he|v:hates|k:playing|g:baseball.|He doesn’t like to exercise outside.", gap:[2]}
+  {cue:"Bobby / 💔 play baseball", a:"g:But|s:he|v:hates|k:playing|g:baseball.|He doesn’t like to exercise outside.", gap:[2]}
  ]},
 
  // ACT E1–E4.
@@ -266,7 +266,7 @@ function render() {
  $("card").classList.toggle("plain-visual", !!slide.plain);
  $("visual").innerHTML = slide.art
   ? (slide.sign ? '<span class="shop-sign">' + slide.sign + '</span>' : '')
-    + '<img alt="' + slide.who + '" src="art/' + slide.art + '.jpg?v=1"><b>' + slide.who + '</b>'
+    + '<img alt="' + slide.who + '" src="art/' + slide.art + '.jpg?v=2"><b>' + slide.who + '</b>'
     + (slide.time ? '<small>' + slide.time + '</small>' : '')
   : "";
  showQuestionPicker(slide.items);
