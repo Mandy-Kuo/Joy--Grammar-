@@ -21,8 +21,8 @@ const slides = [
   {label:"one person → add <b class='v'>-s</b>", ex:"s:The artist|v:loves|k:to play|g:chess."},
   {label:"Ask with <b class='v'>do / does</b>", ex:"g:What|v:does|s:Tom|v:enjoy|k:doing?"},
   {label:"", ex:"s:He|v:enjoys|k:fishing."},
-  {label:"Yes / No question", ex:"v:Does|s:Kelly|v:like|k:to collect|g:stamps?"},
-  {label:"", ex:"g:No,|s:she|v:hates|k:collecting|g:stamps."}
+  {label:"Answer the way you are asked: <b class='k'>to + verb</b> → <b class='k'>to + verb</b>", ex:"v:Does|s:Kelly|v:like|k:to collect|g:stamps?"},
+  {label:"", ex:"g:No,|s:she|v:hates|k:to collect|g:stamps."}
  ]},
 
  {type:"practice", phase:"Concept", title:"k:verb-ing", noFull:true, items:[
@@ -92,10 +92,9 @@ const slides = [
  // Speaking, after Quiz A (new questions).
  {type:"practice", phase:"Speaking", title:"Ask and answer", items:[
   {cue:"What’s your mom’s hobby? (enjoy / cook)", a:"s:She|v:enjoys|k:cooking.", gap:[1,2]},
-  {cue:"Do you like playing basketball?", a:"g:Yes,|s:I|v:love|k:playing|g:basketball.", gap:[2,3],
-   note:"Also OK: Yes, I love to play basketball."},
+  {cue:"Do you like playing basketball?", a:"g:Yes,|s:I|v:love|k:playing|g:basketball.", gap:[2,3]},
   {cue:"What do you love to do?", a:"s:I|v:love|k:to read|g:comic books.", gap:[1,2,3],
-   note:"Also OK: I love reading comic books. After this, students can answer with their own hobbies."}
+   note:"After this, students can answer with their own hobbies."}
  ]},
 
  {type:"practice", phase:"Practice", title:"k:to + verb|⇄|k:verb-ing", items:[
@@ -107,11 +106,11 @@ const slides = [
 
  // Closure: new questions on the Quiz D pictures, answered a different way.
  {type:"write", phase:"Closure · Write the sentence", title:"v:Does|s:the man|v:like|k:to go out|g:on rainy days?", art:"rainy", plain:true,
-  who:"A rainy day", cue:"Answer with verb-ing.", a:"g:No,|s:he|v:hates|k:going out|g:on rainy days."},
+  who:"A rainy day", cue:"Asked with to + verb → answer with to + verb.", a:"g:No,|s:he|v:hates|k:to go out|g:on rainy days."},
  {type:"write", phase:"Closure · Write the sentence", title:"g:What|v:does|s:Tom|v:love|k:to do?", art:"ski", plain:true,
-  who:"Tom", cue:"Answer with to + verb.", a:"s:He|v:loves|k:to ski.", note:"Also OK: He loves skiing."},
+  who:"Tom", cue:"Asked with to + verb → answer with to + verb.", a:"s:He|v:loves|k:to ski."},
  {type:"write", phase:"Closure · Write the sentence", title:"g:What|v:do|s:they|v:enjoy|k:doing?", art:"garden", plain:true,
-  who:"They", cue:"Remember: enjoy + verb-ing.", a:"s:They|v:enjoy|k:gardening."}
+  who:"They", cue:"Asked with verb-ing → answer with verb-ing.", a:"s:They|v:enjoy|k:gardening."}
 ];
 
 const $ = id => document.getElementById(id);
