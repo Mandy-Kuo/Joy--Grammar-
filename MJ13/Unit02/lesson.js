@@ -1,6 +1,6 @@
 // MJ13 Unit 2 · like / love / hate / enjoy + to + verb / verb-ing
 // Sources: textbook "Listen and say", "Look and say", "Look and write"; ACT pp. 3–6 (D1, D2, E); Unit 2 Quiz (A, C, D).
-// Quiz items are practised with the same pattern but new details, so the real Quiz still checks learning.
+// The Quiz's own grammar questions are practised in the "Quiz practice" slides; extra items follow the same patterns.
 // Roles: s = who, v = like / love / hate / enjoy (and do / does), k = to + verb or verb-ing, g = the rest.
 // type: model (answer shown), rule (concept box), practice (blanks + Show Answer), write (answer line + Show Answer)
 const slides = [
@@ -103,6 +103,27 @@ const slides = [
   {cue:"My dad loves to fish.", a:"s:My dad|v:loves|k:fishing.", gap:[3]},
   {cue:"Jenny likes dancing.", a:"s:Jenny|v:likes|k:to dance.", gap:[2,3]}
  ]},
+
+ // Quiz practice: the Unit 2 Quiz grammar questions as printed (A1–A2, C1–C2, D1–D3).
+ {type:"practice", phase:"Quiz practice", title:"Choose the correct response", items:[
+  {cue:"What’s your dad’s hobby?", a:"g:He enjoys fishing.", gap:[0,1,2], noSentence:true,
+   choices:["He hates to fish.","He enjoys fishing.","He’ll go fishing tomorrow."], correct:"He enjoys fishing.", choiceRole:"g"},
+  {cue:"Do you like watching soap operas?", a:"g:Yes. I watch them when I have dinner.", gap:[0,1,2,3,4,5,6,7], noSentence:true,
+   choices:["Yes. I use soap to wash my hands.","Yes. I watch them when I have dinner.","Yes. I’ve been to Sydney Opera House once."], correct:"Yes. I watch them when I have dinner.", choiceRole:"g"}
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
+  {a:"s:Gina|v:hates|k:traveling|g:alone. It’s boring to her.",
+   gap:[2], choices:["traveled","traveling","travels","travel"], correct:"traveling", choiceRole:"k"},
+  {a:"s:The artist|v:loves|k:to play|g:chess, so he often does it in his free time.",
+   gap:[2], choices:["makes","enjoys","hates","loves"], correct:"loves", choiceRole:"v",
+   note:"Not “enjoys”: enjoy + verb-ing only."}
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"v:Does|s:the man|v:hate|k:to go out|g:on rainy days?", art:"rainy", plain:true,
+  who:"A rainy day", a:"g:Yes,|s:he|v:hates|k:to go out|g:on rainy days.", gap:[1,2,3,4,5]},
+ {type:"practice", phase:"Quiz practice", title:"g:What|v:does|s:Tom|v:enjoy|k:doing?", art:"ski", plain:true,
+  who:"Tom", a:"s:He|v:enjoys|k:skiing.", gap:[1,2]},
+ {type:"practice", phase:"Quiz practice", title:"g:What|v:do|s:they|v:love|k:to do?", art:"garden", plain:true,
+  who:"They", a:"s:They|v:love|k:to garden.", gap:[1,2,3]},
 
  // Closure: new questions on the Quiz D pictures, answered a different way.
  {type:"write", phase:"Closure · Write the sentence", title:"v:Does|s:the man|v:like|k:to go out|g:on rainy days?", art:"rainy", plain:true,
@@ -220,7 +241,7 @@ function renderPractice(slide, item) {
   ? '<div class="choices">' + item.words.map(word => '<span class="chip">' + word + '</span>').join("") + '</div>'
   : "";
  const line = '<div class="long" aria-label="Full sentence answer line"></div>';
- $("task").innerHTML = full ? line : bank + sentence(item.a, item.gap);
+ $("task").innerHTML = full ? line : bank + (item.noSentence ? "" : sentence(item.a, item.gap));
  if (item.after) $("task").insertAdjacentHTML("beforeend", sentence(item.after));
  if (item.choices && !full) showChoices(item);
  if (slide.noFull || item.choices) return;

@@ -1,6 +1,6 @@
 // MJ13 Unit 1 · Present Perfect
 // Sources: textbook "Listen and say" + "Look and write" (p. 19), ACT pp. 4–5 (D, E, F), Unit 1 Quiz (A, C, D).
-// Quiz items are practised with the same pattern but new details, so the real Quiz still checks learning.
+// The Quiz's own grammar questions are practised in the "Quiz practice" slides; extra items follow the same patterns.
 // Roles: s = subject, v = have/has + past participle, k = time / signal words, g = the rest.
 // type: model (answer shown), rule (concept box), practice (blanks + Show Answer), write (answer line + Show Answer)
 const slides = [
@@ -107,6 +107,26 @@ const slides = [
   time:"June → October (now)", a:"s:He|v:has been|g:a businessman|k:for|g:five months.", gap:[1,2,4,5]},
  {type:"practice", phase:"Practice", title:"v:Has|s:Jane|v:taken out|g:the garbage|k:yet?", art:"jane-restored", plain:true, who:"Jane",
   a:"No,|s:she|v:hasn’t taken out|g:the garbage|k:yet.", gap:[1,2,3,4,5,6,7]},
+
+ // Quiz practice: the Unit 1 Quiz grammar questions as printed (A1–A2, C1–C3, D1–D3).
+ {type:"model", phase:"Quiz practice", title:"Listen and say", lines:[
+  "s:They|v:have lived|g:in the house|k:since|g:July.",
+  "s:The businessmen|v:have|k:already|v:got|g:in the taxi."
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
+  {a:"s:The fishermen|v:have caught|g:many fish|k:since|g:4 a.m.",
+   gap:[6], choices:["for","since","from","to"], correct:"since", choiceRole:"k"},
+  {a:"s:The singer|v:has been|g:dizzy|k:for|g:thirty minutes.",
+   gap:[2,3], choices:["been","has","has been","have been"], correct:"has been", choiceRole:"v"},
+  {a:"s:I|v:have finished|g:my homework.", after:"Let’s go play ball now.",
+   gap:[1,2], choices:["finish","finishing","has finished","have finished"], correct:"have finished", choiceRole:"v"}
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"k:How long|v:has|s:the girl|v:studied|g:English?", art:"studying-english", plain:true,
+  who:"The girl", time:"Age 7 → Age 17 (now)", a:"s:She|v:has studied|g:English|k:for|g:ten years.", gap:[1,2,4]},
+ {type:"practice", phase:"Quiz practice", title:"k:How long|v:has|s:Rita|v:been|g:sick?", art:"rita", plain:true,
+  who:"Rita", time:"2/15 → now", a:"s:She|v:has been|g:sick|k:since|g:February 15.", gap:[1,2,4]},
+ {type:"write", phase:"Quiz practice", title:"v:Has|s:the rain|v:stopped?", art:"rain", plain:true,
+  who:"The rain", a:"g:No,|s:it|v:hasn’t stopped|k:yet.", note:"Short answer: No, it hasn’t."},
 
  // Closure: two new questions on the Quiz D pictures, answered a different way.
  {type:"write", phase:"Closure · Write the sentence", title:"k:How long|v:has|s:the girl|v:studied|g:English?", art:"studying-english", plain:true,
@@ -283,6 +303,7 @@ function render() {
   }
   answer.insertAdjacentHTML("beforeend", sentence(item.a));
   if (item.after) answer.insertAdjacentHTML("beforeend", sentence(item.after));
+  if (item.note) answer.insertAdjacentHTML("beforeend", '<div class="cue-text">' + item.note + '</div>');
  }
  if (slide.type === "practice" || slide.type === "write") {
   const button = makeButton("show", shown ? "Hide Answer" : "Show Answer", () => {

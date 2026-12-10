@@ -1,6 +1,6 @@
 // MJ13 Unit 3 · to + verb (why we do something) · would rather
 // Sources: textbook "Listen and say", "Look and say", "Look and write"; ACT p. 14–15 (D1–D4, E1–E4); Unit 3 Quiz (A, C3, D, E).
-// Quiz items are practised with the same pattern but new details, so the real Quiz still checks learning.
+// The Quiz's own grammar questions are practised in the "Quiz practice" slides; extra items follow the same patterns.
 // Roles: s = who, v = the action (go / went / will go …), k = to + verb (the reason), g = the rest.
 // type: model (answer shown), rule (concept box), practice (blanks + Show Answer), write (answer line + Show Answer)
 const slides = [
@@ -83,6 +83,32 @@ const slides = [
    a:"s:Ben|v:needs to stay up|g:late|k:to finish|g:his homework.", gap:[0,1,2,3,4,5,6,7,8,9]},
   {words:["to","will go","fish","to the lake","They","."],
    a:"s:They|v:will go|g:to the lake|k:to fish.", gap:[0,1,2,3,4,5,6,7]}
+ ]},
+
+ // Quiz practice: the Unit 3 Quiz grammar questions as printed (A1–A2, C3, D1–D3, E1–E3).
+ {type:"model", phase:"Quiz practice", title:"Listen and say", lines:[
+  "s:The man|v:goes|g:to the lake|k:to watch|g:the sunrise.",
+  "s:My brother|g:often|v:travels|g:to different countries."
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
+  {a:"s:Betty|v:went|g:to the top of the building|k:to see|g:the fireworks.",
+   gap:[8,9], choices:["saw","seeing","to see","has seen"], correct:"to see", choiceRole:"k"},
+  {a:"s:We|v:got up|g:early|k:to catch|g:the first bus.",
+   gap:[4,5], choices:["catch","catching","caught","to catch"], correct:"to catch", choiceRole:"k"},
+  {cue:"Tim: I’m bored. Let’s go jogging at the park.", a:"g:Iris:|v:I’d rather not.|g:It’s too hot outside.",
+   gap:[1,2,3], choices:["Of course.","I’d rather not.","I’m sure about that.","I don’t want to be alone."], correct:"I’d rather not.", choiceRole:"v"}
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"would rather", items:[
+  {cue:"Amy: I’m going to attend a party at Jacky’s house. Do you want to come with me?",
+   a:"g:Bob:|v:I’d rather|k:stay|g:home. His parties are always boring.", gap:[2]}
+ ]},
+ {type:"practice", phase:"Quiz practice", title:"Put the words in order", items:[
+  {words:["to find","They","to the USA","flew","the cure","."],
+   a:"s:They|v:flew|g:to the USA|k:to find|g:the cure.", gap:[0,1,2,3,4,5,6,7,8]},
+  {words:["her report","stay home","Lily","needs to","to finish","."],
+   a:"s:Lily|v:needs to stay|g:home|k:to finish|g:her report.", gap:[0,1,2,3,4,5,6,7,8]},
+  {words:["to","will go","row a boat","to the river","We","."],
+   a:"s:We|v:will go|g:to the river|k:to row|g:a boat.", gap:[0,1,2,3,4,5,6,7,8,9]}
  ]},
 
  // Closure: new questions on the Quiz A pictures.
