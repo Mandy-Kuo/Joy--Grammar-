@@ -69,7 +69,7 @@ const slides = [
   {cue:"The teacher has chosen a winner for the contest.", a:"s:A winner for the contest|v:has been chosen|k:by the teacher.", gap:[5,6,7]},
   {cue:"The bank clerk has not counted the money.", a:"s:The money|v:has not been counted|k:by the bank clerk.", gap:[3,4,5,6]},
   {cue:"The city has closed the highway because of the typhoon.", a:"s:The highway|v:has been closed|k:by the city|g:because of the typhoon.", gap:[0,1,2,3,4,5,6,7]},
-  {cue:"The singer has signed the pictures.", a:"s:The pictures|v:have been signed|k:by the singer.", gap:[0,1,2,3,4,5,6]}
+  {cue:"The singer has signed the pictures.", a:"s:The pictures|v:have been signed|k:by the singer.", gap:[0,1,2,3,4,5,6,7]}
  ]},
 
  // Quiz practice: the Unit 9 Quiz C1–C3 (multiple choice), D (complete) and E (rewrite) as printed.
@@ -90,7 +90,7 @@ const slides = [
  {type:"practice", phase:"Quiz practice", title:"Rewrite the sentence in passive voice", items:[
   {cue:"Tom has fed the cat. (Example)", a:"s:The cat|v:has been fed|k:by Tom.", gap:[]},
   {cue:"The brave man has put out the fire.", a:"s:The fire|v:has been put out|k:by the brave man.", gap:[0,1,2,3,4,5,6,7,8,9]},
-  {cue:"The writer has signed the books.", a:"s:The books|v:have been signed|k:by the writer.", gap:[0,1,2,3,4,5,6]}
+  {cue:"The writer has signed the books.", a:"s:The books|v:have been signed|k:by the writer.", gap:[0,1,2,3,4,5,6,7]}
  ]},
 
  // Closure: new sentences, same pattern.

@@ -79,7 +79,7 @@ const slides = [
  // Quiz practice: the Unit 8 Quiz C1–C3 (multiple choice) and D (complete in passive voice) as printed.
  {type:"practice", phase:"Quiz practice", title:"Choose the correct answer", items:[
   {a:"g:It’s hot today.|s:The food|v:should be put|g:in the refrigerator.",
-   gap:[5,6], choices:["put","putting","be put","have put"], correct:"be put", choiceRole:"v"},
+   gap:[6,7], choices:["put","putting","be put","have put"], correct:"be put", choiceRole:"v"},
   {a:"s:The seat belt|v:must be fastened|g:before the plane starts flying.",
    gap:[3,4], choices:["must","must be","should","should have"], correct:"must be", choiceRole:"v"},
   {cue:"Ted: What caused the big fire?<br>Ken: ______", a:"g:Vic forgot to turn off the stove.", gap:[0,1,2,3,4,5,6], noSentence:true,
